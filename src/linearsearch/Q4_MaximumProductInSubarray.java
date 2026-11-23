@@ -1,4 +1,6 @@
-public class MaximumProductInSubarray {
+package linearsearch;
+
+public class Q4_MaximumProductInSubarray {
 
     public static int maxProductBrute(int[] nums) {
         int maxProduct = Integer.MIN_VALUE;

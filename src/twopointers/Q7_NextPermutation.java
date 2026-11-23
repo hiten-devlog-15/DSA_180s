@@ -1,14 +1,11 @@
+package twopointers;
+
 import java.util.Arrays;
 
-public class NextPermutation {
+public class Q7_NextPermutation {
 
     public static int[] nextPermutation(int[] nums) {
         // Your code goes here
-
-
-        //Brute
-
-
 
         // Optimal
         int pivot = -1;

@@ -1,8 +1,8 @@
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.Map;
+package twopointers;
 
-public class Sort012 {
+import java.util.Arrays;
+
+public class Q5_Sort012 {
     public static int[] sortZeroOneTwo(int[] nums) {
 
         //Brute

@@ -1,4 +1,6 @@
-public class MajorityElement1 {
+package linearsearch;
+
+public class Q1_MajorityElement1 {
     public int majorityElement(int[] nums) {
         // for(int i = 0; i < nums.length; i++){
         //     int cnt = 0;

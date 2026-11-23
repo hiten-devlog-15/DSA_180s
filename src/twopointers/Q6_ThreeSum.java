@@ -1,6 +1,8 @@
+package twopointers;
+
 import java.util.*;
 
-public class ThreeSum {
+public class Q6_ThreeSum {
     public static List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> triplet = new ArrayList<>();
 //        Brute

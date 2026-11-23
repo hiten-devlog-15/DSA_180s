@@ -1,9 +1,11 @@
+package linearsearch;
+
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class MajorityElement2 {
+public class Q3_MajorityElement2 {
     public static List<Integer> majorityElementTwoBrute(int[] nums) {
         List<Integer> list = new ArrayList<>();
         for(int i = 0; i < nums.length; i++){

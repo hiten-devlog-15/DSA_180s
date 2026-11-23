@@ -1,4 +1,6 @@
-public class Kadane_Algorithm {
+package linearsearch;
+
+public class Q2_Kadane_Algorithm {
     public static int maxSubArrayBrute(int[] nums) {
         int sum = nums[0];
         for(int i = 0; i < nums.length; i++){
