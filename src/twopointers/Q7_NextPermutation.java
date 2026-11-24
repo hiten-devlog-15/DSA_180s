@@ -9,27 +9,17 @@ public class Q7_NextPermutation {
 
         // Optimal
         int pivot = -1;
-        int successor = -1;
-
         int left = 0;
         int right = nums.length - 1;
         for(int i = nums.length - 2; i >= 0; i--){
-            if(nums[i] < nums[i+1]) {
+            if(nums[i] < nums[i + 1]) {
                 pivot = i;
-                left = i+1;
+
                 for(int j = nums.length - 1; j > i; j--) {
                     if (nums[j] > nums[pivot]) {
-                        successor = j;
                         int temp = nums[pivot];
-                        nums[pivot] = nums[successor];
-                        nums[successor] = temp;
-                        while(left < right){
-                            int temp2 = nums[left];
-                            nums[left] = nums[right];
-                            nums[right] = temp2;
-                            left++;
-                            right--;
-                        }
+                        nums[pivot] = nums[j];
+                        nums[j] = temp;
                         break;
                     }
                 }
@@ -37,17 +27,20 @@ public class Q7_NextPermutation {
             }
         }
 
-        int a = 0;
-        int b = nums.length-1;
         if(pivot == -1){
-            while(a < b){
-                int temp = nums[a];
-                nums[a] = nums[b];
-                nums[b] = temp;
-                a++;
-                b--;
-            }
+            left = 0;
+        }else{
+            left = pivot +1;
         }
+
+        while(left < right){
+            int temp2 = nums[left];
+            nums[left] = nums[right];
+            nums[right] = temp2;
+            left++;
+            right--;
+        }
+
         return nums;
     }
     public static void main(String[] args) {
