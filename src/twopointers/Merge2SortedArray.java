@@ -61,7 +61,7 @@ public class Merge2SortedArray {
 //        }
 //        return nums1;
 
-        // Optimal
+        // OPTIMAL
         int i = m-1;
         int j = n-1;
         int k = nums1.length - 1;
@@ -88,7 +88,6 @@ public class Merge2SortedArray {
             }
         }
 
-
         while(j > -1){
             nums1[k] = nums2[j];
             j--;
@@ -96,7 +95,6 @@ public class Merge2SortedArray {
         }
 
         return nums1;
-
     }
 
     public static void main(String[] args) {
