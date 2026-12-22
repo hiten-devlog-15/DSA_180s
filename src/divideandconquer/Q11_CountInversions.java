@@ -3,6 +3,21 @@ package divideandconquer;
 public class Q11_CountInversions {
 
     public static long mergeSortCountInversion(int[] arr, int start, int end){
+
+        // public long numberOfInversions(int[] nums) {
+        //     //Brute: Nested Loops
+        //     long count = 0;
+        //     for (int i = 0; i < nums.length; i++){
+        //         for (int j = i+1; j < nums.length; j++){
+        //             if(nums[i] > nums[j]){
+        //                 count++;
+        //             }
+        //         }
+        //     }
+        //     return count;
+
+        // }
+
         if(start >= end){
             return 0;
         }
